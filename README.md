@@ -6,7 +6,7 @@ Deployer recipes, tasks, and configuration for Magento 2 deployments.
 
 ## Requirements
 
-- PHP >= 8.1
+- PHP >= 8.3
 - deployer/deployer ^8.0
 
 ## Installation
@@ -46,8 +46,8 @@ task('deploy', [
     MagentoTasks::TASK_SETUP_UPGRADE,
     MagentoTasks::TASK_CACHE_CLEAR,
     MagentoTasks::TASK_MAINTENANCE_MODE_DISABLE,
-    'cleanup',
-    'success',
+    'deploy:cleanup',
+    'deploy:success',
 ]);
 
 fail('deploy', DeployTasks::TASK_ROLLBACK);
